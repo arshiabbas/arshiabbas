@@ -11,7 +11,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://arshiabbas.github.io/resume" target="blank"><img align="center" src="http://abbasmirza.awebguru.in/wp-content/uploads/2023/11/cropped-favicon-abbas-mirza.webp" alt="arshiabbasmirza" height="30" width="40" /></a>
+<a href="https://arshiabbas.github.io/resume" target="blank"><img align="center" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm7knNlq4Mwr-fh29PCurwk_SkXu2ncYFqteA-UKwjUSCfsC7WwtUAFKnuMNguhl2EsxeBAHGJKndKCQ_FkZ72nvOhpnWm8Tn5OqcOuzPp3Q2j9lHnwCR-lmAHNdA" alt="arshiabbasmirza" height="30" width="40" /></a>
 <a href="https://twitter.com/arshiabbasmirza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="arshiabbasmirza" height="30" width="40" /></a>
 <a href="https://www.linkedin.com/in/arshiabbasmirza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="/in/arshiabbasmirza" height="30" width="40" /></a>
 <a href="https://kaggle.com/mirzaarshiabbas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mirzaarshiabbas" height="30" width="40" /></a>
